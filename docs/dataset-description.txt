@@ -1,0 +1,18 @@
+Dataset description
+===================
+
+File: student-performance.csv
+Type: synthetic CSV dataset
+Purpose: classroom demonstration of exploratory student-performance analysis
+
+Columns
+-------
+student_id: unique student identifier
+student_name: student label
+assignment_marks: marks out of 20
+midterm_marks: marks out of 30
+final_marks: marks out of 50
+attendance_pct: attendance percentage
+total_marks: sum of assignment, midterm, and final marks out of 100
+
+The records are synthetic and contain no personally identifiable student information.

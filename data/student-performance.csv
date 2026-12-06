@@ -1,0 +1,13 @@
+student_id,student_name,assignment_marks,midterm_marks,final_marks,attendance_pct,total_marks
+S001,Student 01,17,24,42,92,83
+S002,Student 02,14,21,36,84,71
+S003,Student 03,19,27,46,96,92
+S004,Student 04,12,19,31,78,62
+S005,Student 05,16,23,40,88,79
+S006,Student 06,18,26,44,94,88
+S007,Student 07,13,20,34,81,67
+S008,Student 08,15,22,38,86,75
+S009,Student 09,20,29,48,98,97
+S010,Student 10,11,18,29,73,58
+S011,Student 11,17,25,41,90,83
+S012,Student 12,16,24,39,87,79
