@@ -1,0 +1,26 @@
+Experiment 9 verification record
+===============================
+
+Repository: https://github.com/Rudraksh-wq/EX9
+Commit: 2fc2e1c215ec037f19d5222e073830d2800a1450
+Recorded: 2026-12-06 (Asia/Calcutta)
+
+Checks completed
+----------------
+- Repository was initially empty.
+- README.md is present at the repository root.
+- data/student-performance.csv is present.
+- docs/dataset-description.txt is present.
+- src/analysis.py is present.
+- notebooks/student_performance_analysis.ipynb is present.
+- performance_comparison.png is present.
+- Python analysis ran successfully.
+- Rows: 12
+- Duplicate rows: 0
+- Missing values: 0
+- Highest performer: Student 09 (97/100)
+
+Screenshots captured in chat
+----------------------------
+1. GitHub repository baseline: empty repository page.
+2. GitHub final repository: populated main branch, one commit, folders, README preview.
